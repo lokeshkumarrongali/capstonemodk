@@ -1,0 +1,2 @@
+npm init -y => to create json files
+npm i express  =>tocreate
